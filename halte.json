@@ -13,7 +13,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": null,
-      "transit": ["fd12"]
+      "transit": ["fd12", "fd13"]
     },
     {
       "uniqid": 2,
@@ -133,7 +133,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": null,
-      "transit": ["fd12"]
+      "transit": ["fd12", "fd13"]
     },
     {
       "uniqid": 11,
@@ -178,7 +178,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": null,
-      "transit": ["fd12"]
+      "transit": ["fd12", "fd13"]
     },
     {
       "uniqid": 14,
@@ -1678,7 +1678,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 2,
       "timetable": "",
-      "transit": ["sbr1", "fd07"]
+      "transit": ["sbr1", "fd07", "fd13"]
     },
     {
       "uniqid": "5ade9c353bc99",
@@ -1693,7 +1693,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 2,
       "timetable": "",
-      "transit": ["sbr1", "fd07"]
+      "transit": ["sbr1", "fd07", "fd13"]
     },
     {
       "uniqid": "5ade9c63ae46a",
@@ -1708,7 +1708,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": "",
-      "transit": ["sbr1"]
+      "transit": ["sbr1", "fd13"]
     },
     {
       "uniqid": "5ade9c92b1209",
@@ -2488,7 +2488,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 2,
       "timetable": null,
-      "transit": ["sbr4", "fd07", "fd03", "fd11"]
+      "transit": ["sbr4", "fd07", "fd03", "fd11", "fd13"]
     },
     {
       "uniqid": "sblb12",
@@ -2548,7 +2548,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": null,
-      "transit": ["sbr4", "fd10"]
+      "transit": ["sbr4", "fd10", "fd13"]
     },
     {
       "uniqid": "1047",
@@ -2788,7 +2788,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 2,
       "timetable": null,
-      "transit": ["sbr4", "fd10"]
+      "transit": ["sbr4", "fd10", "fd13"]
     },
     {
       "uniqid": "sbla23",
@@ -2818,7 +2818,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 2,
       "timetable": null,
-      "transit": ["sbr4", "fd07", "fd03", "fd11"]
+      "transit": ["sbr4", "fd07", "fd03", "fd11", "fd13"]
     },
     {
       "uniqid": "sbla24",
@@ -2848,7 +2848,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 2,
       "timetable": null,
-      "transit": ["sbr4", "fd07", "fd03", "fd11"]
+      "transit": ["sbr4", "fd07", "fd03", "fd11", "fd13"]
     },
     {
       "uniqid": "sbla25",
@@ -3106,21 +3106,6 @@
       "transit": ["tmk2", "fd02", "fd05", "fd09"]
     },
     {
-      "uniqid": "5bac976199cbe",
-      "nama": "Balai Kota A",
-      "description": "Samping Kediaman",
-      "lat": "-7.2609",
-      "lon": "112.74783",
-      "arah": 1,
-      "priority": 0,
-      "sounddekat": "dekat-halte.wav",
-      "soundhalte": "11B_Halte Balai Kota.wav",
-      "soundstop": "kendaraanstop.mp3",
-      "status_transit": 2,
-      "timetable": "",
-      "transit": []
-    },
-    {
       "uniqid": "5bac978c12db5",
       "nama": "Slamet",
       "description": "Depan Grandcity Mall",
@@ -3133,7 +3118,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 2,
       "timetable": "",
-      "transit": []
+      "transit": ["fd13"]
     },
     {
       "uniqid": "5bac9c1ed1a41",
@@ -3148,7 +3133,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 2,
       "timetable": "",
-      "transit": ["tmk2", "fd02", "fd07"]
+      "transit": ["tmk2", "fd02", "fd07", "fd13"]
     },
     {
       "uniqid": "5bac9cb38f709",
@@ -3793,7 +3778,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 2,
       "timetable": "",
-      "transit": ["fd02", "fd07"]
+      "transit": ["fd02", "fd07", "fd13"]
     },
     {
       "uniqid": "6409fcbb0b447",
@@ -3838,7 +3823,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 2,
       "timetable": "",
-      "transit": ["fd02", "fd07"]
+      "transit": ["fd02", "fd07", "fd13"]
     },
     {
       "uniqid": "640a7d5b662f6",
@@ -5368,7 +5353,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": null,
-      "transit": ["tmk2", "fd02", "fd07", "fd04"]
+      "transit": ["tmk2", "fd02", "fd07", "fd04", "fd13"]
     },
     {
       "uniqid": 54,
@@ -5488,7 +5473,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": null,
-      "transit": ["tmk2"]
+      "transit": ["tmk2", "fd13"]
     },
     {
       "uniqid": 69,
@@ -5504,21 +5489,6 @@
       "status_transit": 1,
       "timetable": null,
       "transit": ["tmk2"]
-    },
-    {
-      "uniqid": 72,
-      "nama": "SMA Negeri 4",
-      "description": null,
-      "lat": "-7.265522",
-      "lon": "112.755542",
-      "arah": null,
-      "priority": null,
-      "sounddekat": "dekat-halte.wav",
-      "soundhalte": "halte SMAN 4.mp3",
-      "soundstop": "kendaraanstop.mp3",
-      "status_transit": 1,
-      "timetable": null,
-      "transit": []
     },
     {
       "uniqid": 74,
@@ -5545,21 +5515,6 @@
       "priority": null,
       "sounddekat": "dekat-halte.wav",
       "soundhalte": "Halte Indragiri.mp3",
-      "soundstop": "kendaraanstop.mp3",
-      "status_transit": 1,
-      "timetable": null,
-      "transit": []
-    },
-    {
-      "uniqid": 76,
-      "nama": "Pemuda RRI",
-      "description": null,
-      "lat": "-7.265185",
-      "lon": "112.747505",
-      "arah": null,
-      "priority": null,
-      "sounddekat": "dekat-halte.wav",
-      "soundhalte": "Halte Pemuda RRI.mp3",
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": null,
@@ -7438,7 +7393,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": null,
-      "transit": ["fd03"]
+      "transit": ["fd03", "fd13"]
     },
     {
       "uniqid": "63ec68ae09e4b",
@@ -7453,7 +7408,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": null,
-      "transit": ["fd03"]
+      "transit": ["fd03", "fd13"]
     },
     {
       "uniqid": "63ec69003c93f",
@@ -7468,7 +7423,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": null,
-      "transit": ["fd03"]
+      "transit": ["fd03", "fd13"]
     },
     {
       "uniqid": "63ec69d744434",
@@ -7633,7 +7588,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": "",
-      "transit": ["fd03"]
+      "transit": ["fd03", "fd13"]
     },
     {
       "uniqid": "63ec6d5a5e2e9",
@@ -7723,7 +7678,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": null,
-      "transit": ["fd03"]
+      "transit": ["fd03", "fd13"]
     },
     {
       "uniqid": "63ec6ed638e55",
@@ -7738,7 +7693,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": null,
-      "transit": ["fd03"]
+      "transit": ["fd03", "fd13"]
     },
     {
       "uniqid": "63ec6f378cd37",
@@ -7963,7 +7918,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": null,
-      "transit": ["fd03"]
+      "transit": ["fd03", "fd13"]
     },
     {
       "uniqid": "63ec7e4c6e1b0",
@@ -7978,7 +7933,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 2,
       "timetable": null,
-      "transit": ["fd07", "fd03"]
+      "transit": ["fd07", "fd03", "fd13"]
     },
     {
       "uniqid": "63ec7e8888364",
@@ -7993,7 +7948,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 2,
       "timetable": null,
-      "transit": ["fd07", "fd03"]
+      "transit": ["fd07", "fd03", "fd13"]
     },
     {
       "uniqid": "63ec7ec560f5c",
@@ -8008,7 +7963,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 2,
       "timetable": null,
-      "transit": ["fd07", "fd03"]
+      "transit": ["fd07", "fd03", "fd13"]
     },
     {
       "uniqid": "63ec7f0bd3575",
@@ -8368,7 +8323,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": "",
-      "transit": []
+      "transit": ["fd13"]
     },
     {
       "uniqid": "3b100",
@@ -8399,21 +8354,6 @@
       "status_transit": 1,
       "timetable": "",
       "transit": ["fd03"]
-    },
-    {
-      "uniqid": "3b101",
-      "nama": "RSUD Eka Candrarini",
-      "description": "",
-      "lat": "-7.326351",
-      "lon": "112.785241",
-      "arah": 1,
-      "priority": 80,
-      "sounddekat": "dekat-halte.wav",
-      "soundhalte": "dekat-halte.wav",
-      "soundstop": "kendaraanstop.mp3",
-      "status_transit": 1,
-      "timetable": "",
-      "transit": []
     },
     {
       "uniqid": "64c376d1e02af",
@@ -8923,7 +8863,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": "",
-      "transit": ["fd03"]
+      "transit": ["fd03", "fd13"]
     },
     {
       "uniqid": "64cb619195230",
@@ -9133,7 +9073,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": "",
-      "transit": ["fd03"]
+      "transit": ["fd03", "fd13"]
     },
     {
       "uniqid": "66d7c5816d4e8",
@@ -9463,7 +9403,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": "",
-      "transit": ["fd04"]
+      "transit": ["fd04", "fd13"]
     },
     {
       "uniqid": "63ec60ea1474c",
@@ -9493,7 +9433,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 2,
       "timetable": "",
-      "transit": ["fd07", "fd04"]
+      "transit": ["fd07", "fd04", "fd13"]
     },
     {
       "uniqid": "n7b",
@@ -9508,7 +9448,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 2,
       "timetable": "",
-      "transit": ["fd07", "fd04"]
+      "transit": ["fd07", "fd04", "fd13"]
     },
     {
       "uniqid": "63ec617f8efb2",
@@ -9598,7 +9538,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 2,
       "timetable": "",
-      "transit": ["fd07"]
+      "transit": ["fd07", "fd13"]
     },
     {
       "uniqid": "66d7cc169fc5f",
@@ -9793,7 +9733,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 2,
       "timetable": "",
-      "transit": ["fd07", "fd04"]
+      "transit": ["fd07", "fd04", "fd13"]
     },
     {
       "uniqid": "66d7d8511da1c",
@@ -9883,7 +9823,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": "",
-      "transit": ["fd04"]
+      "transit": ["fd04", "fd13"]
     },
     {
       "uniqid": "66d7ce1a664a1",
@@ -10363,7 +10303,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": null,
-      "transit": ["fd10"]
+      "transit": ["fd10", "fd13"]
     },
     {
       "uniqid": "10a7",
@@ -10393,7 +10333,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": null,
-      "transit": ["fd10"]
+      "transit": ["fd10", "fd13"]
     },
     {
       "uniqid": "10a8",
@@ -10423,7 +10363,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": null,
-      "transit": ["fd10"]
+      "transit": ["fd10", "fd13"]
     },
     {
       "uniqid": "10a9",
@@ -10528,7 +10468,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": null,
-      "transit": ["fd10"]
+      "transit": ["fd10", "fd13"]
     },
     {
       "uniqid": "10b13",
@@ -10678,7 +10618,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": null,
-      "transit": ["fd10"]
+      "transit": ["fd10", "fd13"]
     },
     {
       "uniqid": "5bac9bf5880a9",
@@ -10693,7 +10633,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 2,
       "timetable": null,
-      "transit": ["tmk2", "fd10"]
+      "transit": ["tmk2", "fd10", "fd13"]
     },
     {
       "uniqid": "l7b",
@@ -10708,7 +10648,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 2,
       "timetable": null,
-      "transit": ["fd07", "fd10"]
+      "transit": ["fd07", "fd10", "fd13"]
     },
     {
       "uniqid": "10b20",
@@ -10918,7 +10858,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": null,
-      "transit": ["fd10"]
+      "transit": ["fd10", "fd13"]
     },
     {
       "uniqid": "10b27",
@@ -10948,7 +10888,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": null,
-      "transit": ["fd10"]
+      "transit": ["fd10", "fd13"]
     },
     {
       "uniqid": "10b28",
@@ -10978,7 +10918,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": null,
-      "transit": ["fd10"]
+      "transit": ["fd10", "fd13"]
     },
     {
       "uniqid": "10b29",
@@ -11053,7 +10993,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": null,
-      "transit": ["fd10"]
+      "transit": ["fd10", "fd13"]
     },
     {
       "uniqid": "10b32",
@@ -11383,7 +11323,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": null,
-      "transit": ["fd11"]
+      "transit": ["fd11", "fd13"]
     },
     {
       "uniqid": "11a11",
@@ -11473,7 +11413,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": null,
-      "transit": ["fd11"]
+      "transit": ["fd11", "fd13"]
     },
     {
       "uniqid": "11b29",
@@ -13168,7 +13108,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": "",
-      "transit": ["fd07"]
+      "transit": ["fd07", "fd13"]
     },
     {
       "uniqid": "e7",
@@ -13228,7 +13168,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": "",
-      "transit": ["fd07"]
+      "transit": ["fd07", "fd13"]
     },
     {
       "uniqid": "g7",
@@ -13348,7 +13288,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": "",
-      "transit": ["fd07"]
+      "transit": ["fd07", "fd13"]
     },
     {
       "uniqid": "m7",
@@ -13378,7 +13318,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": "",
-      "transit": ["fd07"]
+      "transit": ["fd07", "fd13"]
     },
     {
       "uniqid": "q7",
@@ -13528,7 +13468,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": "",
-      "transit": ["fd07"]
+      "transit": ["fd07", "fd13"]
     },
     {
       "uniqid": "w7b",
@@ -13558,7 +13498,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": "",
-      "transit": ["fd07"]
+      "transit": ["fd07", "fd13"]
     },
     {
       "uniqid": "y7",
@@ -13573,7 +13513,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": "",
-      "transit": ["fd07"]
+      "transit": ["fd07", "fd13"]
     },
     {
       "uniqid": "y7b",
@@ -13603,7 +13543,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": "",
-      "transit": ["fd07"]
+      "transit": ["fd07", "fd13"]
     },
     {
       "uniqid": "z7b",
@@ -13693,7 +13633,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": "",
-      "transit": ["fd07"]
+      "transit": ["fd07", "fd13"]
     },
     {
       "uniqid": 1219,
@@ -13757,7 +13697,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd12", "fd03"]
+      "transit": ["fd12", "fd03", "fd13"]
     },
     {
       "uniqid": 1103,
@@ -13918,6 +13858,1478 @@
       "timetable": "",
       "keterangantambahan": "",
       "transit": ["fd05"]
+    },
+    {
+      "uniqid": 1051231,
+      "nama": "Rungkut Madya 2A",
+      "description": "FEEDER",
+      "lat": "-7.331573",
+      "lon": "112.778868",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "05. Halte Rungkut Madya.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051232,
+      "nama": "Rungkut Asri Tengah A",
+      "description": "FEEDER",
+      "lat": "-7.330493",
+      "lon": "112.775329",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Rungkut Asri Tengah.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051233,
+      "nama": "Balai Yasa Gubeng",
+      "description": "FEEDER",
+      "lat": "-7.26248",
+      "lon": "112.75357",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Balai Yasa Gubeng.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051234,
+      "nama": "SMA Negeri 17",
+      "description": "FEEDER",
+      "lat": "-7.327702",
+      "lon": "112.775434",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte SMA Negeri 17.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051235,
+      "nama": "SMP Negeri 35",
+      "description": "FEEDER",
+      "lat": "-7.32711",
+      "lon": "112.773074",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte SMP Negeri 35.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051236,
+      "nama": "Rungkut Asri 1A",
+      "description": "FEEDER",
+      "lat": "-7.325104",
+      "lon": "112.770676",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Rungkut Asri.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051237,
+      "nama": "Kantor Kelurahan Kali Rungkut A",
+      "description": "FEEDER",
+      "lat": "-7.322805",
+      "lon": "112.770657",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Kantor Kelurahan Kali Rungkut.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051238,
+      "nama": "SPBU Panjang Jiwo",
+      "description": "FEEDER",
+      "lat": "-7.308257",
+      "lon": "112.767729",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte SPBU Panjang Jiwo.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051239,
+      "nama": "Nginden Intan Raya A",
+      "description": "FEEDER",
+      "lat": "-7.306252",
+      "lon": "112.768448",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Nginden Intan Raya.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051240,
+      "nama": "Nginden Intan Raya 2A",
+      "description": "FEEDER",
+      "lat": "-7.304277",
+      "lon": "112.768743",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Nginden Intan Raya.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051241,
+      "nama": "SDN Nginden Jangkungan",
+      "description": "FEEDER",
+      "lat": "-7.302696",
+      "lon": "112.769552",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte SDN Nginden Jangkungan.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051242,
+      "nama": "Manyar Tirtoyoso Utara",
+      "description": "FEEDER",
+      "lat": "-7.2830089",
+      "lon": "112.7719497",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Manyar Tirtoyoso Utara.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051243,
+      "nama": "Manyar Tirtomoyo B",
+      "description": "FEEDER",
+      "lat": "-7.2871664",
+      "lon": "112.7714149",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Manyar Tirtomoyo.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051244,
+      "nama": "Manyar Kartika B",
+      "description": "FEEDER",
+      "lat": "-7.2907826",
+      "lon": "112.7654566",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Manyar Kartika.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051245,
+      "nama": "Klinik Gotong Royong B",
+      "description": "FEEDER",
+      "lat": "-7.2920101",
+      "lon": "112.7646176",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Klinik Gotong Royong.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051246,
+      "nama": "Manyar Kartika Barat B",
+      "description": "FEEDER",
+      "lat": "-7.2930237",
+      "lon": "112.7643628",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Manyar Kartika Barat.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051247,
+      "nama": "Manyar Rejo B",
+      "description": "FEEDER",
+      "lat": "-7.2938701",
+      "lon": "112.7634509",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Manyar Rejo.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051248,
+      "nama": "Manyar Rejo A",
+      "description": "FEEDER",
+      "lat": "-7.2937161",
+      "lon": "112.7634515",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Manyar Rejo.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051249,
+      "nama": "Manyar Kartika Barat A",
+      "description": "FEEDER",
+      "lat": "-7.2930051",
+      "lon": "112.764277",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Manyar Kartika Barat.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051251,
+      "nama": "Klinik Gotong Royong A",
+      "description": "FEEDER",
+      "lat": "-7.2919383",
+      "lon": "112.7645988",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Klinik Gotong Royong.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051252,
+      "nama": "Manyar Kartika A",
+      "description": "FEEDER",
+      "lat": "-7.2907666",
+      "lon": "112.7653975",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Manyar Kartika.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051253,
+      "nama": "Manyar Tirtomoyo A",
+      "description": "FEEDER",
+      "lat": "-7.287147",
+      "lon": "112.771023",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Manyar Tirtomoyo.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051254,
+      "nama": "Manyar Tirtoasri",
+      "description": "FEEDER",
+      "lat": "-7.282926",
+      "lon": "112.771633",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Manyar Tirtoasri.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051255,
+      "nama": "Nginden Baru",
+      "description": "FEEDER",
+      "lat": "-7.30263",
+      "lon": "112.769673",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Nginden Baru.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051256,
+      "nama": "Nginden Intan Raya 2B",
+      "description": "FEEDER",
+      "lat": "-7.304192",
+      "lon": "112.769056",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Nginden Intan Raya.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051257,
+      "nama": "Nginden Intan Raya B",
+      "description": "FEEDER",
+      "lat": "-7.306369",
+      "lon": "112.76873",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Nginden Intan Raya.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051258,
+      "nama": "Kantor Kelurahan Kali Rungkut B",
+      "description": "FEEDER",
+      "lat": "-7.322926",
+      "lon": "112.770767",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Kantor Kelurahan Kali Rungkut.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051259,
+      "nama": "Rungkut Asri 1B",
+      "description": "FEEDER",
+      "lat": "-7.325115",
+      "lon": "112.77077",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Rungkut Asri.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051260,
+      "nama": "Rungkut Asri",
+      "description": "FEEDER",
+      "lat": "-7.326924",
+      "lon": "112.772838",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Rungkut Asri.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051261,
+      "nama": "Perpustakaan Kota",
+      "description": "FEEDER",
+      "lat": "-7.32775",
+      "lon": "112.775632",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Perpustakaan Kota.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051262,
+      "nama": "Rungkut Asri Tengah B",
+      "description": "FEEDER",
+      "lat": "-7.330418",
+      "lon": "112.775484",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Rungkut Asri Tengah.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051263,
+      "nama": "SMP Negeri 29",
+      "description": "FEEDER",
+      "lat": "-7.26581",
+      "lon": "112.75336",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte SMP Negeri 29.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051264,
+      "nama": "Rungkut Madya 2B",
+      "description": "FEEDER",
+      "lat": "-7.331443",
+      "lon": "112.778884",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "05. Halte Rungkut Madya.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051265,
+      "nama": "Purimas",
+      "description": "FEEDER",
+      "lat": "-7.33171",
+      "lon": "112.78495",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Purimas.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051266,
+      "nama": "Nusa Indah",
+      "description": "FEEDER",
+      "lat": "-7.3296939",
+      "lon": "112.791931",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Nusa Indah.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051267,
+      "nama": "SMA Negeri 1",
+      "description": "FEEDER",
+      "lat": "-7.25752",
+      "lon": "112.7489",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte SMA Negeri 1.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051268,
+      "nama": "Terminal Bulak",
+      "description": "",
+      "lat": "-7.2265259",
+      "lon": "112.7867158",
+      "arah": 1,
+      "priority": 80,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "44. Shelter Bulak.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051269,
+      "nama": "Pasar Turi B",
+      "description": "FEEDER",
+      "lat": "-7.2448158",
+      "lon": "112.7341403",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Pasar Turi B.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051270,
+      "nama": "Puskesmas Pembantu Kenjeran",
+      "description": "FEEDER",
+      "lat": "-7.2239738",
+      "lon": "112.7873563",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Puskesmas Pembantu Kenjeran.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051271,
+      "nama": "Kramat Gantung",
+      "description": "FEEDER",
+      "lat": "-7.25198",
+      "lon": "112.73711",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Kramat Gantung.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051272,
+      "nama": "Kantor Kelurahan Kedung Cowek",
+      "description": "FEEDER",
+      "lat": "-7.2225521",
+      "lon": "112.7869553",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Kantor Kelurahan Kedung Cowek.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051273,
+      "nama": "Nambangan B",
+      "description": "FEEDER",
+      "lat": "-7.22212",
+      "lon": "112.78288",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Nambangan B.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051274,
+      "nama": "Cak Durasim B",
+      "description": "FEEDER",
+      "lat": "-7.25591",
+      "lon": "112.73882",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "33_Halte Cak Durasim.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051275,
+      "nama": "Pasar Nambangan",
+      "description": "FEEDER",
+      "lat": "-7.2221824",
+      "lon": "112.777719",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Pasar Nambangan.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051276,
+      "nama": "Samsat Kenjeran 2",
+      "description": "FEEDER",
+      "lat": "-7.2232912",
+      "lon": "112.7762385",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Samsat Kenjeran 2.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051277,
+      "nama": "Kecilung",
+      "description": "FEEDER",
+      "lat": "-7.25703",
+      "lon": "112.74563",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Kecilung.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051278,
+      "nama": "SMP Negeri 15 A",
+      "description": "FEEDER",
+      "lat": "-7.2261703",
+      "lon": "112.7754258",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte SMP Negeri 15 A.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051279,
+      "nama": "SMA Negeri 2",
+      "description": "FEEDER",
+      "lat": "-7.25684",
+      "lon": "112.74899",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte SMA Negeri 2.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051280,
+      "nama": "SMP Negeri 15 B",
+      "description": "FEEDER",
+      "lat": "-7.226628",
+      "lon": "112.7749108",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte SMP Negeri 15 B.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051281,
+      "nama": "Samsat Kenjeran 1",
+      "description": "FEEDER",
+      "lat": "-7.2232912",
+      "lon": "112.7762385",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Samsat Kenjeran 1.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051282,
+      "nama": "Kedinding Lor B",
+      "description": "FEEDER",
+      "lat": "-7.2217403",
+      "lon": "112.7749813",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Kedinding Lor B.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051283,
+      "nama": "Ponpes Assalafi Al Fithrah",
+      "description": "FEEDER",
+      "lat": "-7.2213913",
+      "lon": "112.7699595",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Ponpes Assalafi Al Fithrah.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051284,
+      "nama": "Platuk Donomulyo B",
+      "description": "FEEDER",
+      "lat": "-7.2220808",
+      "lon": "112.7679807",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Platuk Donomulyo B.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051285,
+      "nama": "Residen Sudirman",
+      "description": "FEEDER",
+      "lat": "-7.2591584",
+      "lon": "112.7537402",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Residen Sudirman.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051286,
+      "nama": "Dukuh Bulak Banteng",
+      "description": "FEEDER",
+      "lat": "-7.2226726",
+      "lon": "112.7659224",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Dukuh Bulak Banteng.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051287,
+      "nama": "SDN Pacarkeling V A",
+      "description": "FEEDER",
+      "lat": "-7.2583619",
+      "lon": "112.7549327",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte SDN Pacarkeling V A.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051288,
+      "nama": "Kedung Mangu Timur B",
+      "description": "FEEDER",
+      "lat": "-7.2235822",
+      "lon": "112.7630182",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Kedung Mangu Timur B.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051289,
+      "nama": "SMK Bina Insani",
+      "description": "FEEDER",
+      "lat": "-7.25741",
+      "lon": "112.757",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte SMK Bina Insani.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051290,
+      "nama": "Kedung Mangu B",
+      "description": "FEEDER",
+      "lat": "-7.2247782",
+      "lon": "112.7598153",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Kedung Mangu B.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051291,
+      "nama": "Jagiran A",
+      "description": "FEEDER",
+      "lat": "-7.25502",
+      "lon": "112.75954",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Jagiran A.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051292,
+      "nama": "Tenggumung Baru B",
+      "description": "FEEDER",
+      "lat": "-7.2274517",
+      "lon": "112.7585814",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Tenggumung Baru B.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051293,
+      "nama": "Sidotopo Wetan B",
+      "description": "FEEDER",
+      "lat": "-7.2306762",
+      "lon": "112.7572482",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Sidotopo Wetan B.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051294,
+      "nama": "Dipo Gerbong Sidotopo B",
+      "description": "FEEDER",
+      "lat": "-7.2346857",
+      "lon": "112.7578153",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Dipo Gerbong Sidotopo B.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051295,
+      "nama": "Alun-Alun Rangkah A",
+      "description": "FEEDER",
+      "lat": "-7.24861",
+      "lon": "112.76483",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Alun-Alun Rangkah A.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051296,
+      "nama": "Pasar Lasa Sidotopo B",
+      "description": "FEEDER",
+      "lat": "-7.2399654",
+      "lon": "112.7580719",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Pasar Lasa Sidotopo B.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051297,
+      "nama": "Tambak Segaran A",
+      "description": "FEEDER",
+      "lat": "-7.2476",
+      "lon": "112.76191",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Tambak Segaran A.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051298,
+      "nama": "RSUD dr. Mohamad Soewandhie B",
+      "description": "FEEDER",
+      "lat": "-7.2461645",
+      "lon": "112.7583658",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte RSUD dr. Mohamad Soewandhie B.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051299,
+      "nama": "Tambak Segaran B",
+      "description": "FEEDER",
+      "lat": "-7.24747",
+      "lon": "112.76191",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Tambak Segaran B.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051300,
+      "nama": "Kenjeran IV",
+      "description": "FEEDER",
+      "lat": "-7.2416146",
+      "lon": "112.7561088",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Kenjeran IV.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051301,
+      "nama": "Alun-Alun Rangkah B",
+      "description": "FEEDER",
+      "lat": "-7.24865",
+      "lon": "112.76492",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Alun-Alun Rangkah B.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051302,
+      "nama": "Pasar Lasa Sidotopo A",
+      "description": "FEEDER",
+      "lat": "-7.2399734",
+      "lon": "112.7579458",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Pasar Lasa Sidotopo A.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051303,
+      "nama": "Dipo Gerbong Sidotopo A",
+      "description": "FEEDER",
+      "lat": "-7.2347868",
+      "lon": "112.7576598",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Dipo Gerbong Sidotopo A.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051304,
+      "nama": "Sidotopo Wetan A",
+      "description": "FEEDER",
+      "lat": "-7.2307427",
+      "lon": "112.757157",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Sidotopo Wetan A.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051305,
+      "nama": "Tenggumung Baru A",
+      "description": "FEEDER",
+      "lat": "-7.2274039",
+      "lon": "112.7584741",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Tenggumung Baru A.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051306,
+      "nama": "Kedung Mangu A",
+      "description": "FEEDER",
+      "lat": "-7.224725",
+      "lon": "112.7593594",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Kedung Mangu A.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051307,
+      "nama": "Jagiran B",
+      "description": "FEEDER",
+      "lat": "-7.25509",
+      "lon": "112.75964",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Jagiran B.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051308,
+      "nama": "Kedung Mangu Timur A",
+      "description": "FEEDER",
+      "lat": "-7.223489",
+      "lon": "112.7630477",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Kedung Mangu Timur A.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051309,
+      "nama": "Sawentar",
+      "description": "FEEDER",
+      "lat": "-7.2576271",
+      "lon": "112.7569643",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Sawentar.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051310,
+      "nama": "SD Al Ichsan",
+      "description": "FEEDER",
+      "lat": "-7.2226526",
+      "lon": "112.7658031",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte SD Al Ichsan.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051311,
+      "nama": "SDN Pacarkeling V B",
+      "description": "FEEDER",
+      "lat": "-7.2584869",
+      "lon": "112.7549032",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte SDN Pacarkeling V B.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051312,
+      "nama": "Platuk Donomulyo A",
+      "description": "FEEDER",
+      "lat": "-7.2220103",
+      "lon": "112.7679633",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Platuk Donomulyo A.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051313,
+      "nama": "Tapak Siring",
+      "description": "FEEDER",
+      "lat": "-7.2602424",
+      "lon": "112.7542805",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Tapak Siring.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051314,
+      "nama": "Kedinding Lor Kemuning",
+      "description": "FEEDER",
+      "lat": "-7.221205",
+      "lon": "112.7701472",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Kedinding Lor Kemuning.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051315,
+      "nama": "Kedinding Lor A",
+      "description": "FEEDER",
+      "lat": "-7.2216099",
+      "lon": "112.7748257",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Kedinding Lor A.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051316,
+      "nama": "Kidal",
+      "description": "FEEDER",
+      "lat": "-7.2636139",
+      "lon": "112.7546551",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Kidal.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051317,
+      "nama": "SMA Negeri 19",
+      "description": "FEEDER",
+      "lat": "-7.222088",
+      "lon": "112.7776989",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte SMA Negeri 19.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051318,
+      "nama": "Petojo",
+      "description": "FEEDER",
+      "lat": "-7.2636276",
+      "lon": "112.7566388",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Petojo.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051319,
+      "nama": "Nambangan A",
+      "description": "FEEDER",
+      "lat": "-7.222",
+      "lon": "112.78268",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Nambangan A.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051320,
+      "nama": "Nambangan Perak",
+      "description": "FEEDER",
+      "lat": "-7.2225015",
+      "lon": "112.7871055",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Nambangan Perak.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051321,
+      "nama": "Gubeng Masjid",
+      "description": "FEEDER",
+      "lat": "-7.26581",
+      "lon": "112.75336",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Gubeng Masjid.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051322,
+      "nama": "Cumpat",
+      "description": "FEEDER",
+      "lat": "-7.2240324",
+      "lon": "112.787465",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte Cumpat.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051323,
+      "nama": "Ngemplak",
+      "description": "FEEDER",
+      "lat": "-7.25746",
+      "lon": "112.74434",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "8B_Halte Ngemplak.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
     }
   ]
 }
