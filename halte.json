@@ -1678,7 +1678,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 2,
       "timetable": "",
-      "transit": ["sbr1", "fd07", "fd13"]
+      "transit": ["sbr1", "fd07"]
     },
     {
       "uniqid": "5ade9c353bc99",
@@ -1693,7 +1693,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 2,
       "timetable": "",
-      "transit": ["sbr1", "fd07", "fd13"]
+      "transit": ["sbr1", "fd07"]
     },
     {
       "uniqid": "5ade9c63ae46a",
@@ -1708,7 +1708,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": "",
-      "transit": ["sbr1", "fd13"]
+      "transit": ["sbr1"]
     },
     {
       "uniqid": "5ade9c92b1209",
@@ -3118,7 +3118,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 2,
       "timetable": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": "5bac9c1ed1a41",
@@ -9823,7 +9823,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": "",
-      "transit": ["fd04", "fd13"]
+      "transit": ["fd04"]
     },
     {
       "uniqid": "66d7ce1a664a1",
@@ -10303,7 +10303,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": null,
-      "transit": ["fd10", "fd13"]
+      "transit": ["fd10"]
     },
     {
       "uniqid": "10a7",
@@ -10333,7 +10333,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": null,
-      "transit": ["fd10", "fd13"]
+      "transit": ["fd10"]
     },
     {
       "uniqid": "10a8",
@@ -10363,7 +10363,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": null,
-      "transit": ["fd10", "fd13"]
+      "transit": ["fd10"]
     },
     {
       "uniqid": "10a9",
@@ -10858,7 +10858,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": null,
-      "transit": ["fd10", "fd13"]
+      "transit": ["fd10"]
     },
     {
       "uniqid": "10b27",
@@ -10888,7 +10888,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": null,
-      "transit": ["fd10", "fd13"]
+      "transit": ["fd10"]
     },
     {
       "uniqid": "10b28",
@@ -10918,7 +10918,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": null,
-      "transit": ["fd10", "fd13"]
+      "transit": ["fd10"]
     },
     {
       "uniqid": "10b29",
@@ -13108,7 +13108,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": "",
-      "transit": ["fd07", "fd13"]
+      "transit": ["fd07"]
     },
     {
       "uniqid": "e7",
@@ -13168,7 +13168,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": "",
-      "transit": ["fd07", "fd13"]
+      "transit": ["fd07"]
     },
     {
       "uniqid": "g7",
@@ -13288,7 +13288,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": "",
-      "transit": ["fd07", "fd13"]
+      "transit": ["fd07"]
     },
     {
       "uniqid": "m7",
@@ -13468,7 +13468,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": "",
-      "transit": ["fd07", "fd13"]
+      "transit": ["fd07"]
     },
     {
       "uniqid": "w7b",
@@ -13498,7 +13498,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": "",
-      "transit": ["fd07", "fd13"]
+      "transit": ["fd07"]
     },
     {
       "uniqid": "y7",
@@ -13513,7 +13513,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": "",
-      "transit": ["fd07", "fd13"]
+      "transit": ["fd07"]
     },
     {
       "uniqid": "y7b",
@@ -13543,7 +13543,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": "",
-      "transit": ["fd07", "fd13"]
+      "transit": ["fd07"]
     },
     {
       "uniqid": "z7b",
@@ -13633,7 +13633,7 @@
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
       "timetable": "",
-      "transit": ["fd07", "fd13"]
+      "transit": ["fd07"]
     },
     {
       "uniqid": 1219,
@@ -14449,7 +14449,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051269,
@@ -14465,7 +14465,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051270,
@@ -14481,7 +14481,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051271,
@@ -14497,7 +14497,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051272,
@@ -14513,7 +14513,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051273,
@@ -14529,7 +14529,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051274,
@@ -14545,7 +14545,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051275,
@@ -14561,7 +14561,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051276,
@@ -14577,7 +14577,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051277,
@@ -14593,7 +14593,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051278,
@@ -14609,7 +14609,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051279,
@@ -14625,7 +14625,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051280,
@@ -14641,7 +14641,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051281,
@@ -14657,7 +14657,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051282,
@@ -14673,7 +14673,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051283,
@@ -14689,7 +14689,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051284,
@@ -14705,7 +14705,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051285,
@@ -14721,7 +14721,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051286,
@@ -14737,7 +14737,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051287,
@@ -14753,7 +14753,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051288,
@@ -14769,7 +14769,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051289,
@@ -14785,7 +14785,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051290,
@@ -14801,7 +14801,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051291,
@@ -14817,7 +14817,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051292,
@@ -14833,7 +14833,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051293,
@@ -14849,7 +14849,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051294,
@@ -14865,7 +14865,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051295,
@@ -14881,7 +14881,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051296,
@@ -14897,7 +14897,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051297,
@@ -14913,7 +14913,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051298,
@@ -14929,7 +14929,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051299,
@@ -14945,7 +14945,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051300,
@@ -14961,7 +14961,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051301,
@@ -14977,7 +14977,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051302,
@@ -14993,7 +14993,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051303,
@@ -15009,7 +15009,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051304,
@@ -15025,7 +15025,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051305,
@@ -15041,7 +15041,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051306,
@@ -15057,7 +15057,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051307,
@@ -15073,7 +15073,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051308,
@@ -15089,7 +15089,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051309,
@@ -15105,7 +15105,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051310,
@@ -15121,7 +15121,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051311,
@@ -15137,7 +15137,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051312,
@@ -15153,7 +15153,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051313,
@@ -15169,7 +15169,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051314,
@@ -15185,7 +15185,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051315,
@@ -15201,7 +15201,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051316,
@@ -15217,7 +15217,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051317,
@@ -15233,7 +15233,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051318,
@@ -15249,7 +15249,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051319,
@@ -15265,7 +15265,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051320,
@@ -15281,7 +15281,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051321,
@@ -15297,7 +15297,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051322,
@@ -15313,7 +15313,7 @@
       "status_transit": 1,
       "timetable": "",
       "keterangantambahan": "",
-      "transit": ["fd13"]
+      "transit": []
     },
     {
       "uniqid": 1051323,
@@ -15327,6 +15327,102 @@
       "soundhalte": "8B_Halte Ngemplak.wav",
       "soundstop": "kendaraanstop.mp3",
       "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": []
+    },
+    {
+      "uniqid": 1051324,
+      "nama": "RSUD Eka Candrarini 1",
+      "description": null,
+      "lat": "-7.326464",
+      "lon": "112.78422",
+      "arah": 2,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte RSUD Eka Candrarini.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051325,
+      "nama": "Manyar",
+      "description": "FEEDER",
+      "lat": "-7.298512",
+      "lon": "112.762228",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "35B_Halte Manyar.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 2,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051326,
+      "nama": "SMA Negeri 4",
+      "description": "SMAN 4 (Eksisting)",
+      "lat": "-7.265475",
+      "lon": "112.755469",
+      "arah": 2,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "halte SMAN 4.mp3",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 2,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051327,
+      "nama": "Pemuda RRI",
+      "description": "Di dekat JPO/ Seberang Delta Plasa",
+      "lat": "-7.265231",
+      "lon": "112.747547",
+      "arah": 2,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "23_Halte Pemuda.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 2,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051328,
+      "nama": "RSUD Eka Candrarini",
+      "description": "",
+      "lat": "-7.326352",
+      "lon": "112.785242",
+      "arah": 1,
+      "priority": 80,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "Halte RSUD Eka Candrarini.mp3",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 1,
+      "timetable": "",
+      "keterangantambahan": "",
+      "transit": ["fd13"]
+    },
+    {
+      "uniqid": 1051329,
+      "nama": "Balai Kota A",
+      "description": "Samping Kediaman",
+      "lat": "-7.260962",
+      "lon": "112.747822",
+      "arah": 1,
+      "priority": 0,
+      "sounddekat": "dekat-halte.wav",
+      "soundhalte": "11B_Halte Balai Kota.wav",
+      "soundstop": "kendaraanstop.mp3",
+      "status_transit": 2,
       "timetable": "",
       "keterangantambahan": "",
       "transit": ["fd13"]

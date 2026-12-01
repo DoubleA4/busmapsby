@@ -41,6 +41,28 @@ def find_candidate(source_stop, candidates):
     return min(matches, key=lambda match: match[1]) if matches else None
 
 
+def infer_route_code(path, route_data, override):
+    route_code = override
+    if route_code is None:
+        filename_match = re.fullmatch(r"[a-z]+\d+", path.stem, flags=re.IGNORECASE)
+        route_name = route_data.get("namarute", "")
+        if not isinstance(route_name, str):
+            route_name = ""
+        name_match = re.match(r"\s*([a-z]+\d+)\b", route_name, flags=re.IGNORECASE)
+        match = filename_match or name_match
+        if not match:
+            raise ValueError(
+                "Could not infer a route code from the filename or namarute; "
+                "provide --route-code."
+            )
+        route_code = match.group(0)
+
+    route_code = route_code.strip().lower()
+    if not re.fullmatch(r"[a-z][a-z0-9]*", route_code):
+        raise ValueError(f"Invalid route code: {route_code!r}")
+    return route_code
+
+
 def main():
     repo_root = Path(__file__).resolve().parents[1]
     parser = argparse.ArgumentParser(
@@ -58,6 +80,10 @@ def main():
         help="Path to halte.json (default: repository's halte.json)",
     )
     parser.add_argument(
+        "--route-code",
+        help="Transit label override (default: inferred from filename or namarute)",
+    )
+    parser.add_argument(
         "--write",
         action="store_true",
         help="Write the merge (default is preview only)",
@@ -71,6 +97,7 @@ def main():
     ):
         raise ValueError("Expected halte.halte and route.datahalte to be arrays.")
 
+    route_code = infer_route_code(args.new_json, route_data, args.route_code)
     stops = halte_data["halte"]
     existing_stops = list(stops)
     numeric_ids = [
@@ -96,8 +123,8 @@ def main():
             stop, distance = candidate
             if not isinstance(stop.get("transit"), list):
                 stop["transit"] = []
-            if "fd13" not in stop["transit"]:
-                stop["transit"].append("fd13")
+            if route_code not in stop["transit"]:
+                stop["transit"].append(route_code)
             matched.append(
                 {
                     "name": source_stop["nama"],
@@ -112,13 +139,14 @@ def main():
         new_stop["nama"] = clean_stop_name(new_stop["nama"])
         new_stop["uniqid"] = next_id
         next_id += 1
-        new_stop["transit"] = ["fd13"]
+        new_stop["transit"] = [route_code]
         stops.append(new_stop)
         added.append(new_stop)
 
     print(
         json.dumps(
             {
+                "routeCode": route_code,
                 "matched": len(matched),
                 "deduplicated": len(deduplicated),
                 "added": len(added),
