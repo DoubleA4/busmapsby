@@ -210,19 +210,7 @@ footer {
 }
 
 #notif-content a {
-  display: inline-block;
-  background-color: #007bff; /* A nice, standard blue button color */
-  color: #ffffff !important; /* Forces the text color to be white, overriding the inline color="blue" */
-  padding: 10px 20px;
-  margin-top: 10px;
-  border-radius: 5px;
-  text-decoration: none; /* Removes the underline */
-  font-weight: bold;
-  transition: background-color 0.3s ease; /* Smooth hover effect */
-}
-
-/* Hover effect to make it feel interactive */
-#notif-content a:hover {
-  background-color: #0056b3; /* Darker blue when hovered */
-  text-decoration: none;
+  color: lightskyblue !important;
+  text-decoration: underline;
+  background-color: #00000000 !important;
 }
